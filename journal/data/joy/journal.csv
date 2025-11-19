@@ -1,0 +1,9 @@
+date,text,primary_emotion,intensity,keywords,image_path
+2025-11-05,Joy,joy,0.998,joy|love|sadness,
+2025-11-10,happy,joy,0.996,joy|sadness|love,
+2025-11-18,sad,sadness,0.998,sadness|anger|fear,
+2025-11-19,"Today was really heavy. I felt lonely even when I was surrounded by people. 
+There’s this heaviness in my chest that I can’t get rid of, and I just want the day to end.
+",desire,0.615,desire|sadness|disappointment,
+2025-11-22,cold,anger,0.997,anger|fear|love,
+2025-11-23,sad,sadness,0.998,sadness|anger|fear,

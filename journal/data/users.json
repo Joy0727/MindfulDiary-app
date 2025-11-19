@@ -1,0 +1,14 @@
+{
+  "user": {
+    "username": "user",
+    "password_hash": "aa5c940c21a7b083963e84571ab77ed3696aa832d18c8cf795bd8716fb1ade5e"
+  },
+  "joy": {
+    "username": "joy",
+    "password_hash": "079d5751045e127e45cf1a01a02e6e4a24642eb07b7210ac08cc58c7139d2034"
+  },
+  "zhuaiwang": {
+    "username": "zhuaiwang",
+    "password_hash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92"
+  }
+}

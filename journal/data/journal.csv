@@ -1,0 +1,6 @@
+date,text,primary_emotion,intensity,keywords,image_path
+2025-11-16,"Today was heavier than I expected. I woke up feeling tired and a little overwhelmed even before I started my work. During class, I felt anxious that I wasn't keeping up, and it made me frustrated with myself.
+But later in the evening, a friend called and we talked for a long time. It didn’t fix everything, but it made me feel calmer and a bit more hopeful.
+I’m still stressed, but at least I don’t feel alone anymore.",sadness,0.96,sadness|fear|surprise,
+2025-11-17,I feel sad,sadness,0.999,sadness|anger|love,
+2025-11-18,joy,joy,0.998,joy|love|sadness,
